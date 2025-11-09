@@ -1,0 +1,15 @@
+# Пример файла .env
+# Скопируйте этот файл в .env и заполните своими значениями
+
+# Токены
+TELEGRAM_BOT_TOKEN=ваш_токен_бота_здесь
+CURRENCY_ACCESS_KEY=ваш_ключ_api_exchangerate_host_здесь
+
+# Настройки кэширования (в часах)
+CACHE_EXPIRY_HOURS=1
+
+# Настройки базы данных
+DATABASE_NAME=travel_wallet.db
+
+# Настройки бота
+MAX_EXPENSES_PER_PAGE=10
